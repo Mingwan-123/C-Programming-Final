@@ -33,10 +33,8 @@ GymLog
 
 실행 예시
 
-    PART (Legs, Chest, Back): Legs
-    EXERCISE (Squat, Bench): Squat
-    WEIGHT(kg) REPS SETS: 80 10 4
-    Saved! VOLUME = 3200.0 kg
+<img width="1919" height="1005" alt="스크린샷 2026-12-14 023949" src="https://github.com/user-attachments/assets/8e198cfa-528a-4625-a6fa-fa362ada3806" />
+
 
 AI 활용 및 문제 해결
 
